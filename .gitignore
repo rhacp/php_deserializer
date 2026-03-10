@@ -1,0 +1,27 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# Composer
+/vendor/
+
+# Environment
+.env
+.env.*
+
+# Logs
+*.log
+
+# PHPUnit
+.phpunit.result.cache
+
+# Ignore all debug files (sensitive payloads)
+debug/*
+
+# Keep the folder itself
+!debug/.gitkeep
